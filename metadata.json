@@ -1,0 +1,5 @@
+{
+  "name": "TennisMatch",
+  "description": "A mobile-first social app for tennis players to find matches and partners with a tinder-style selection interface.",
+  "requestFramePermissions": []
+}
